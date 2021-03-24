@@ -1,1 +1,1 @@
-Welcome to the SynchroCalculator wiki!
+Bienvenue sur le wiki du Synchro Calculator!
