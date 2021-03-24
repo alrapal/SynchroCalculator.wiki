@@ -1,5 +1,3 @@
-# Bienvenue sur le wiki du SynchroCalculator!
-
 ## Installation
 ### Mac
 
