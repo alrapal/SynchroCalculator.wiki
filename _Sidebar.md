@@ -7,5 +7,5 @@
 ## [Synchro](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#synchro)
 ## [Dommages](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#dommages)
 ## [Messages d'erreur](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#messages-derreur)
-## [Interface des sorts](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#interface-de-sort)
+## [Interface des sorts](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#interface-des-sorts)
 ## [Garder au premier plan](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#garder-au-premier-plan)
