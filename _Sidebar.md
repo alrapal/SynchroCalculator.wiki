@@ -1,3 +1,6 @@
+# [Installation](https://github.com/alrapal/SynchroCalculator/wiki/Installation)
+
+
 # [Tutoriel](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel)
 ## [Interface génerale](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#interface-g%C3%A9n%C3%A9rale)
 ## [Adversaire](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#adversaire)
