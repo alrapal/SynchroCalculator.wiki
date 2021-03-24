@@ -53,7 +53,7 @@ Si vous souhaitez réinitialiser l'appli, cliquez sur "Reset".
 
 En dessous de la partie calcul, se trouve un espace sur lequel vous pouvez lire les différents messages d'erreur si vous effectuez une manoeuvre non autorisée (un objet introuvable, des formats invalides, etc). 
 
-## Interface de sort
+## Interface des sorts
 ![sorts](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/Capture%20d%E2%80%99e%CC%81cran%202021-03-24%20a%CC%80%2011.37.27.png)
 
 Lorsque vous générez un téléfrag avec un sort qui boost votre synchro, vous pouvez cliquez dessus. Cela produira les effets suivants:
