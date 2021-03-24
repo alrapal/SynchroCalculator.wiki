@@ -1,4 +1,4 @@
-Bienvenue sur le wiki du Synchro Calculator!
+# Bienvenue sur le wiki du Synchro Calculator!
 
 ## [Installation](https://github.com/alrapal/SynchroCalculator/wiki/Installation)
 ## [Tutoriel](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel)
