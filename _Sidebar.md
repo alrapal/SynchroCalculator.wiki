@@ -1,1 +1,0 @@
-[https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#interface-g%C3%A9n%C3%A9rale](Interface génerale)
