@@ -8,6 +8,7 @@
 5. Double-cliquez sur l'application pour la lancer. 
 
 ### Windows
+#### Version .zip
 
 1. Rendez-vous [ici](https://github.com/alrapal/SynchroCalculator/releases/latest) et téléchargez le fichier nommé Synchro_Calculator_Windows.zip
 2. Extraire l'ensemble des fichiers
@@ -22,4 +23,8 @@
 
 L'invite de commande sera minimisé automatiquement lorsque vous lancer l'appli via le raccourci. 
 
-Une version en format .exe est en cours d'étude
+#### Version .exe
+
+1. Installez la dernière version de Java SE depuis le site d'[Oracle](https://www.oracle.com/java/technologies/javase-downloads.html)
+2. Double cliquez sur Synchro Calculator.exe
+3. Vous pouvez le placer à l'emplacement de votre choix
