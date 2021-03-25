@@ -25,6 +25,6 @@ L'invite de commande sera minimisé automatiquement lorsque vous lancer l'appli 
 
 #### Version .jar (A venir)
 
-1. Téléchargez et installez la dernière version de Java SE depuis le site d'[Oracle](https://www.oracle.com/java/technologies/javase-downloads.html)
+1. Téléchargez et installez la dernière version de Java SE depuis le site d'[Oracle](https://www.oracle.com/java/technologies/javase-jdk16-downloads.html)
 2. Télécharger le fichier SynchroCalculatorForWindows.jar depuis cette [page]() et placez le à l'emplacement de votre choix. 
 3. Lancez le calculateur en double-cliquant dessus.
