@@ -23,8 +23,14 @@
 
 L'invite de commande sera minimisé automatiquement lorsque vous lancer l'appli via le raccourci. 
 
-#### Version .jar (A venir)
+#### Version .jar
 
 1. Téléchargez et installez la dernière version de Java SE depuis le site d'[Oracle](https://www.oracle.com/java/technologies/javase-jdk16-downloads.html)
-2. Télécharger le fichier SynchroCalculatorForWindows.jar depuis cette [page]() et placez le à l'emplacement de votre choix. 
+2. Télécharger le fichier SynchroCalculatorForWindows.jar depuis cette [page](https://github.com/alrapal/SynchroCalculator/releases/tag/v1.0) et placez le à l'emplacement de votre choix. 
 3. Lancez le calculateur en double-cliquant dessus.
+
+Si vous désirez modifier l'icône:
+
+1. Créez un raccourci du .jar a l'emplacement de votre choix
+2. Clique-droit sur le raccourci et allez dans les priorités
+3. Choisissez de changer l'icône et sélectionnez l'icône de votre choix. Vous pouvez utiliser [celle-ci](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/Icone_SynchroCalculator_Windows.ico) qui est celle choisie pour le programme
