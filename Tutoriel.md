@@ -6,6 +6,10 @@
 ### Résistances:
 ![Adversaire](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/Capture%20d%E2%80%99e%CC%81cran%202021-03-24%20a%CC%80%2011.36.01.png)
 1. Entrez ici les résistances air fixes de l'adversaire (pensez à ajouter les éventuels réductions fixes comme rempart des Fécas par exemple).
+***
+En attendant une mise à jour sur les boosts alliés sur la synchro. Vous pouvez ajouter des dommages fixes en ajustant les résistances. Par exemple, en faisant une maitrise de l'arc sur la synchro, enlever 60 de résistances fixes. 
+***
+
 2. Entrez les résistances air en %
 ### Dommages subits:
 ![dommages subits](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/Capture%20d%E2%80%99e%CC%81cran%202021-03-24%20a%CC%80%2011.36.43.png)
