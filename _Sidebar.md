@@ -1,5 +1,6 @@
 # [Installation](https://github.com/alrapal/SynchroCalculator/wiki/Installation)
 
+# [Changelogs](https://github.com/alrapal/SynchroCalculator/wiki/Changelogs)
 
 # [Tutoriel](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel)
 ## [Interface génerale](https://github.com/alrapal/SynchroCalculator/wiki/Tutoriel#interface-g%C3%A9n%C3%A9rale)
