@@ -1,7 +1,7 @@
 # Synchro Calculator - Tuto
 
 ## Interface générale
-![Interface](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/Capture%20d%E2%80%99e%CC%81cran%202021-03-24%20a%CC%80%2011.44.14.png)
+![Interface](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/interface.png)
 ## Adversaire
 ### Résistances:
 ![Adversaire](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/Capture%20d%E2%80%99e%CC%81cran%202021-03-24%20a%CC%80%2011.36.01.png)
@@ -12,20 +12,23 @@ En attendant une mise à jour sur les boosts alliés sur la synchro. Vous pouvez
 
 2. Entrez les résistances air en %
 ### Dommages subits:
-![dommages subits](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/Capture%20d%E2%80%99e%CC%81cran%202021-03-24%20a%CC%80%2011.36.43.png)
+![dommages subits](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/dommages%20subits.png)
 
 Cette partie est dédiée aux dommages subits (Bouclier Féca, souffrance du Sacrieur, vulnérabilité du Pandawa par exemple. 
 #### Pour ajouter un bonus:
 1. Donnez un intitulé au choix au bonus dans la partie "nom" (facultatif)
-2. Ecrivez la valeur comme indiquée dans la timeline en regardant les effets sur l'adversaire (exemple: dommages subits x80%). N'entrez que la valeur sans le "%"
+2. Ecrivez la valeur comme indiquée dans la timeline en regardant les effets sur l'adversaire (exemple: dommages subits x70%). N'entrez que la valeur sans le "%"
 3. Appuyez sur le bouton "+"
+4. Activez ou désactivez la prise en compte du multiplicateur dans le calcul de dommages en activant ou désactivant la checkbox en face du multiplicateur choisi.
 
-#### Pour enlever un bonus:
+#### Pour enlever un bonus de la liste:
 1. Sélectionnez le en cliquant sur le bonus dans la liste
 2. Cliquez sur le bouton "-"
 
 ### Boucliers et items légendaires:
 ![shieldsandepics](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/Capture%20d%E2%80%99e%CC%81cran%202021-03-24%20a%CC%80%2011.36.56.png)
+
+> Pour l'instant, les sorts modifiants les résistances mêlées ou distances ne sont pas pris en charge par le calculateur. 
 
 Vous pouvez ajouter ici le bouclier de votre adversaire ainsi que les éventuels items légendaires portés.
 #### Pour ajouter un item: 
@@ -40,8 +43,14 @@ Si votre item n'est pas présent, c'est qu'il n'influence pas les dommages de la
 2. Cliquez sur le bouton "-"
 
 ## Synchro
-![Synchro](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/Capture%20d%E2%80%99e%CC%81cran%202021-03-24%20a%CC%80%2011.36.08.png)
-1. Sélectionnez le niveau du sort en cochant le bouton correspondant
+![Synchro](https://github.com/alrapal/SynchroCalculator/blob/master/TutorialResources/synchro.png)
+1. Entrez votre base de dommage pour votre Synchro
+  - Par défaut la base est celle du niveau 200
+  - Pour connaitre votre base, il suffit de faire exploser votre synchro directement après l'avoir invoquée sur une cible qui possède 0% air.
+  - La dernière base utilisée est sauvegardée d'une utilisation a l'autre par le calculateur.
+
+> Les dommages de base de la Synchro évoluent en fonction du niveau du xélor de manière non linéaire. Cette solution est la seule permettant un calcul de dommages fiable pour les niveaux en dessous du niveau 200 en attendant d'obtenir une formule claire pour les dommages. 
+
 2. Vous pouvez entrer le boost manuellement (pensez à inclure le téléfrag qui déclenchera l'explosion dans le calcul). Vous devez entrer un multiple de 200 sans le signe "%"
 3. Si votre Synchro est tuée, vous pouvez en générer une neuve en cliquant sur "Nouvelle Synchro"
 ## Dommages
