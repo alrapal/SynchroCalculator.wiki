@@ -1,1 +1,1 @@
-### [Changelog v1.0.1]()
+### [Changelog v1.0.1](https://github.com/alrapal/SynchroCalculator/wiki/Changelog-v1.0.1)
