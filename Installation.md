@@ -1,5 +1,7 @@
 ## Installation
-### Mac
+### Mac (INTEL)
+
+(Il n'existe pas de version pour Mac M1 pour l'instant).
 
 1. Rendez-vous [ici](https://github.com/alrapal/SynchroCalculator/releases/latest) et téléchargez le fichier nommé SynchroCalculator_Mac.dmg
 2. Double-cliquez sur le .dmg pour l'extraire
